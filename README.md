@@ -1,4 +1,4 @@
-# ATUA-Assignment-3-Schelling-ABM
+# Schelling-ABM
 
 This repository contains my submission for **ATUA Assignment 3** on **Agent-Based Modelling (ABM)** and the **Schelling segregation model**.
 
